@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#4F6D7A"               # slate: buttons, slider, checkboxes
+backgroundColor = "#FFFFFF"            # white page
+secondaryBackgroundColor = "#EAEFF2"   # light slate: dropdowns and input boxes
+textColor = "#2B3A42"                  # dark slate text
+font = "sans serif"
